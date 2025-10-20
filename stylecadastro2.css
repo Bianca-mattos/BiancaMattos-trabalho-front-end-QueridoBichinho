@@ -1,0 +1,110 @@
+body{
+    background-color: rgb(173, 211, 236);
+   
+}
+
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+
+.feito {
+    margin: 0;
+    display: flex;
+    background-color: rgb(142, 189, 220)
+}
+
+
+a {
+  color: #000000; /* cor normal do link */
+  text-decoration: none; /* tira o sublinhado */
+  transition: color 0.5s; /* faz a transição de cor durar 0.5 segundos */
+}
+
+/* Quando passar o mouse */
+a:hover {
+  color: #4478e8; /* cor que você quer que ele mude */
+  text-decoration: underline;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between; /* coloca título de um lado e links do outro */
+  align-items: center; /* centraliza na vertical */
+  padding: 10px 20px; /* espaçamento */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 50%; /* espaço entre os links */
+      padding-left: 40%;
+}
+
+nav ul li {
+  font-size: 150%;
+  display: inline-block;
+  
+}
+.titulo{
+    font-size: 300%;
+
+    padding-right: 0%;
+    color: #1a3d7c;
+    font-weight: bold; 
+    }
+
+footer {
+   text-align: center;
+    background: #7aa2f2;
+    padding: 40px 0;
+    text-align: center;
+}
+
+
+.texto p{
+    text-align: center;
+    font-size: 22px;
+}
+
+.texto h2{
+    text-align: center;
+    font-size: 30px;
+     color: #1a3d7c;
+    font-weight: bold; 
+}
+
+
+fieldset {
+  width: 80%;       /* ocupa 90% da largura da tela */
+  max-width: 80%; /* limita para no máximo 700px */
+  margin: 20px auto; /* centraliza horizontalmente */
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  font-size: 20px;
+  display: flex;
+  flex-wrap: wrap; /* permite quebra de linha nos itens flex */
+  gap: 20px;
+  box-sizing: border-box; /* importante para incluir padding na largura */
+      
+}
+
+input, select {
+  max-width: 100%; /* para não ultrapassar o container */
+  width: 100%;     /* para ocupar toda a largura disponível */
+  box-sizing: border-box;
+}
+
+
+.enviar {
+  font-size: 100%;
+  background-color:#7aa2f2;
+}
+
+.enviar:hover {
+  background: #1a3d7c;
+    transform: scale(1.03);
+}

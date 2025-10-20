@@ -1,0 +1,149 @@
+body{
+    background-color: rgb(173, 211, 236)
+}
+
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+
+.feito {
+    margin: 0;
+    display: flex;
+    background-color: rgb(142, 189, 220)
+}
+
+
+
+a {
+  color: #000000; /* cor normal do link */
+  text-decoration: none; /* tira o sublinhado */
+  transition: color 0.5s; /* faz a transição de cor durar 0.5 segundos */
+}
+
+/* Quando passar o mouse */
+a:hover {
+  color: #4478e8; /* cor que você quer que ele mude */
+  text-decoration: underline;
+}
+nav {
+  display: flex;
+  justify-content: space-between; /* coloca título de um lado e links do outro */
+  align-items: center; /* centraliza na vertical */
+  padding: 10px 20px; /* espaçamento */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 50%; /* espaço entre os links */
+      padding-left: 20%;
+}
+
+nav ul li {
+  font-size: 150%;
+  display: inline-block;
+  
+}
+.titulo{
+    font-size: 200%;
+
+    padding-right: 0%;
+    color: #1a3d7c;
+    font-weight: bold; 
+    }
+
+
+footer {
+   text-align: center;
+    background: #7aa2f2;
+    padding: 40px 0;
+    text-align: center;
+}
+
+
+.texto {
+  text-align: center;
+  color :#1a3d7c;
+  font-size: 40px;
+  padding-top: 40px;
+  font-weight: bold;
+}
+
+
+
+.motivo  {
+    width: 940px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.motivo li {
+    display: inline-block;
+    text-align: center;
+     width: 45%;
+     vertical-align: top;
+     margin: 0 2% 20px 2%;
+     padding: 30px 20px;
+     box-sizing: border-box;
+     border: 2px solid #000000;
+     border-radius: 10px;
+}
+
+.motivo li:hover {
+    border-color:  #7aa2f2;
+}
+
+.motivo li:active {
+     border-color: #088C19;
+}
+
+
+
+.produtos li:hover h2{
+    font-size: 34px;
+}
+
+.nome-motivo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #1a3d7c;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #7aa2f2;
+  transform: scale(1.05);
+}
+
+
+.explicacao {
+  font-size: 110%;
+  color: #000000;
+}
+
+p {
+  color: #1a3d7c;
+}

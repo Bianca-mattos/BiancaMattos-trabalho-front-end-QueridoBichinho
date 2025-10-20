@@ -1,0 +1,198 @@
+body{
+    background-color: rgb(173, 211, 236)
+}
+
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+
+.feito {
+    margin: 0;
+    display: flex;
+    background-color: rgb(142, 189, 220)
+}
+
+
+
+a {
+  color: #000000; /* cor normal do link */
+  text-decoration: none; /* tira o sublinhado */
+  transition: color 0.5s; /* faz a transição de cor durar 0.5 segundos */
+}
+
+/* Quando passar o mouse */
+a:hover {
+  color: #4478e8; /* cor que você quer que ele mude */
+  text-decoration: underline;
+}
+nav {
+  display: flex;
+  justify-content: space-between; /* coloca título de um lado e links do outro */
+  align-items: center; /* centraliza na vertical */
+  padding: 10px 20px; /* espaçamento */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 50%; /* espaço entre os links */
+      padding-left: 20%;
+}
+
+nav ul li {
+  font-size: 150%;
+  display: inline-block;
+  
+}
+.titulo{
+    font-size: 200%;
+
+    padding-right: 0%;
+    color: #1a3d7c;
+    font-weight: bold; 
+    }
+
+
+footer {
+   text-align: center;
+    background: #7aa2f2;
+    padding: 40px 0;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.cadastro-pet {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: rgb(173, 211, 236);
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #1a3d7c;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Foto container grande e pontilhado */
+.foto-container {
+  position: relative;
+  width: 250px;  /* menor largura */
+  height: 250px; /* altura proporcional */
+  margin: 0 auto 20px auto; /* centraliza horizontalmente */
+  border: 2px dashed #1a3d7c;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.foto-container input[type="file"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.foto-container span {
+  color: #1a3d7c;
+  font-weight: bold;
+  text-align: center;
+}
+
+.foto-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+  border-radius: 12px;
+}
+
+
+/* Inputs e botão */
+form label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form select, form input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+
+form button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1a3d7c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #154270;
+}
+
+
+
+
+
+
+
+
+
+fieldset {
+  border: 2px solid #1a3d7c;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #1a3d7c;
+  padding: 0 5px;
+}
+
+fieldset label {
+  display: block;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  margin-right: 8px;
+  accent-color: #1a3d7c; /* muda a cor do radio no navegador moderno */
+}

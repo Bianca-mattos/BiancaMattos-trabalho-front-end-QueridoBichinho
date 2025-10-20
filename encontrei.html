@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Desaparecido/Encontrado</title>
+    <link rel="shortcut icon" type="./image/ico" href="./midia/logo.png ">
+    <link rel="stylesheet" href="./conteudos/reset.css">
+    <link rel="stylesheet" href="styleencontrei.css">
+</head>
+<body>
+
+    <header >
+        <div class="feito"> 
+            <img src="./midia/logo.png" alt="" height="50" width="50"> 
+           <img src="./midia/feito.png" alt="" height="50" width="60">
+        </div><br><br>
+        <nav>
+
+          <p class="titulo"> Pet Desaparecido/Encontrado</p>
+            <ul>
+                <li>
+                   
+                       
+                   
+                   <a href="./cadastro.html">Cadastro</a> 
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                  <a href="./index.html">Adoção </a>
+                    &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; 
+                  <a href="./perdi.html">Perdi/Encontrei um PET</a>
+                    &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; 
+                  <a href="./sobre.html">Sobre nós</a>
+                </li>
+            </ul>
+        </nav>
+        <img src="./midia/gato4.png" alt="" width="100%" height="250">
+
+
+        
+    </header>
+
+
+
+
+
+
+<main class="cadastro-pet">
+  <h1>Cadastrar Animal Encontrado</h1> <br>
+
+
+      <h2>Características do Animal</h2> <br>
+
+<center>Faça o upload da imagem do Animal:</center> <br>
+  <form id="form-pet">
+    <!-- Foto primeiro -->
+    <div class="foto-container" id="foto-container">
+      <input type="file" id="foto" name="foto" accept="image/*">
+      <span id="placeholder">Clique ou arraste a foto aqui</span>
+      <img id="preview" src="" alt="Preview da Foto">
+    </div>
+
+    <!-- Características depois -->
+
+
+    <!-- Espécie -->
+    <label for="especie">Espécie:</label>
+    <select id="especie" name="especie">
+      <option value="" disabled selected>Selecione a espécie</option>
+      <option value="felino">Felino</option>
+      <option value="canino">Canino</option>
+      <option value="coelho">Coelho</option>
+      <option value="reptil">Réptil</option>
+      <option value="ave">Ave</option>
+      <option value="roedor">Roedor</option>
+      <option value="anfibio">Anfíbio</option>
+      <option value="outro">Outro</option>
+    </select>
+
+    <!-- Sexo -->
+    <label for="sexo">Sexo:</label>
+    <select id="sexo" name="sexo">
+      <option value="" disabled selected>Selecione o sexo</option>
+      <option value="macho">Macho</option>
+      <option value="femea">Fêmea</option>
+      <option value="nao_sei">Não sei</option>
+    </select>
+
+    <!-- Porte -->
+    <label for="porte">Porte:</label>
+    <select id="porte" name="porte">
+      <option value="" disabled selected>Selecione o porte</option>
+      <option value="micro">Micro</option>
+      <option value="mini">Mini</option>
+      <option value="pequeno">Pequeno</option>
+      <option value="medio">Médio</option>
+      <option value="grande">Grande</option>
+    </select>
+
+    <!-- Microchip -->
+    <label for="microchip">Microchip:</label>
+    <input type="text" id="microchip" name="microchip" placeholder="Digite o número do microchip, se houver">
+
+
+
+
+
+
+
+  <h2>Local onde o Animal foi Resgatado</h2>
+
+<!-- Estado -->
+<label for="estado">Estado:</label>
+<select id="estado" name="estado">
+  <option value="" disabled selected>Selecione o estado</option>
+  <option value="ac">Acre</option>
+  <option value="al">Alagoas</option>
+  <option value="ap">Amapá</option>
+  <option value="am">Amazonas</option>
+  <option value="ba">Bahia</option>
+  <option value="ce">Ceará</option>
+  <option value="df">Distrito Federal</option>
+  <option value="es">Espírito Santo</option>
+  <option value="go">Goiás</option>
+  <option value="ma">Maranhão</option>
+  <option value="mt">Mato Grosso</option>
+  <option value="ms">Mato Grosso do Sul</option>
+  <option value="mg">Minas Gerais</option>
+  <option value="pa">Pará</option>
+  <option value="pb">Paraíba</option>
+  <option value="pr">Paraná</option>
+  <option value="pe">Pernambuco</option>
+  <option value="pi">Piauí</option>
+  <option value="rj">Rio de Janeiro</option>
+  <option value="rn">Rio Grande do Norte</option>
+  <option value="rs">Rio Grande do Sul</option>
+  <option value="ro">Rondônia</option>
+  <option value="rr">Roraima</option>
+  <option value="sc">Santa Catarina</option>
+  <option value="sp">São Paulo</option>
+  <option value="se">Sergipe</option>
+  <option value="to">Tocantins</option>
+</select>
+
+<!-- Cidade -->
+<label for="cidade">Cidade:</label>
+<input type="text" id="cidade" name="cidade" placeholder="Digite a cidade">
+
+<!-- Bairro / Rua / Ponto de referência -->
+<label for="bairro">Bairro / Rua / Ponto de referência:</label>
+<input type="text" id="bairro" name="bairro" placeholder="Digite o local exato do resgate">
+
+
+
+
+
+
+<h2>Questionário sobre o Animal</h2>
+
+<!-- 1. Animal encontra-se ferido? -->
+<fieldset>
+  <legend>1. Animal encontra-se ferido?</legend>
+  <label><input type="radio" name="ferido" value="sim"> Sim</label>
+  <label><input type="radio" name="ferido" value="nao"> Não</label>
+  <label><input type="radio" name="ferido" value="nao_sei"> Não sei</label>
+</fieldset>
+
+<!-- 2. Animal demonstra sinais de agressividade? -->
+<fieldset>
+  <legend>2. Animal demonstra sinais de agressividade?</legend>
+  <label><input type="radio" name="agressivo" value="sim"> Sim</label>
+  <label><input type="radio" name="agressivo" value="nao"> Não</label>
+</fieldset>
+
+<!-- 3. Qual a coloração predominante? -->
+<fieldset>
+  <legend>3. Qual a coloração predominante?</legend>
+  <label><input type="radio" name="cor" value="branca"> Branca</label>
+  <label><input type="radio" name="cor" value="preta"> Preta</label>
+  <label><input type="radio" name="cor" value="amarela"> Amarela / caramelo</label>
+  <label><input type="radio" name="cor" value="tigrada"> Tigrada</label>
+  <label><input type="radio" name="cor" value="marrom"> Marrom</label>
+</fieldset>
+
+<!-- 4. Qual o padrão de pelagem? -->
+<fieldset>
+  <legend>4. Qual o padrão de pelagem ou como o animal se encontra no momento da fuga/avistamento?</legend>
+  <label><input type="radio" name="pelagem" value="curto_encaracolado"> Pelo curto encaracolado ou frisado</label>
+  <label><input type="radio" name="pelagem" value="ondulado_longo"> Pelo ondulado e longo</label>
+  <label><input type="radio" name="pelagem" value="textura_dura"> Pelagem de textura dura / pelo de "arame"</label>
+  <label><input type="radio" name="pelagem" value="longa_lisa"> Pelagem longa lisa</label>
+  <label><input type="radio" name="pelagem" value="curta_lisa"> Pelagem curta lisa</label>
+</fieldset>
+
+<!-- 5. Qual raça mais se assemelha ao animal em questão? -->
+<fieldset>
+  <legend>5. Qual raça mais se assemelha ao animal em questão?</legend>
+  <label><input type="radio" name="raca" value="vira_lata"> Sem raça definida / "vira-lata"</label>
+  <label><input type="radio" name="raca" value="akita"> Akita</label>
+  <label><input type="radio" name="raca" value="basset"> Basset</label>
+  <label><input type="radio" name="raca" value="poodle"> Poodle</label>
+  <label><input type="radio" name="raca" value="pinscher"> Pinscher</label>
+  <label><input type="radio" name="raca" value="pastor"> Pastor</label>
+  <label><input type="radio" name="raca" value="border_collie"> Border Collie</label>
+  <label><input type="radio" name="raca" value="boxer"> Boxer</label>
+  <label><input type="radio" name="raca" value="buldogue"> Buldogue</label>
+  <label><input type="radio" name="raca" value="beagle"> Beagle</label>
+  <label><input type="radio" name="raca" value="persa"> Persa (felino)</label>
+  <label><input type="radio" name="raca" value="siames"> Siamês (felino)</label>
+  <label><input type="radio" name="raca" value="pit_bull"> Pit Bull</label>
+</fieldset>
+
+
+
+
+<button type="submit" href="./index.html">Cadastrar</button>
+
+
+    
+  </form>
+</main>
+
+
+  <script src="funcencontrei.js"></script>
+
+
+
+    <footer>
+     <img src="./midia/logo.png" alt="" height="100px"> <br>
+      &#169; Criado por Bianca Mattos da Silva <br>
+            📧 Contato: <a href="https://mail.google.com/mail/u/0/?fs=1&to=bianca.mattos.silva@escola.pr.gov.br&tf=cm" target="_blank">bianca.mattos.silva@escola.pr.gov.br - escolar </a>  <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="https://mail.google.com/mail/u/0/?fs=1&to=biancamattosdasilva13@gmail.com&tf=cm" target="_blank"> biancamattosdasilva13@gmail.com - pessoal </a> <br>
+
+            📱 Redes Sociais:  instagram:  <a href=https://www.instagram.com/mbiancandy target="_blank">@mbiancandy  </a> <br>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            
+           GitHub:  <a href="https://github.com/Bianca-mattos" target="_blank">Bianca-mattos </a> <br>
+</footer>
+
+</body>
+</html>

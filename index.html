@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Querido Bichinho</title>
+    <link rel="shortcut icon" type="./image/ico" href="./midia/logo.png ">
+    <link rel="stylesheet" href="./conteudos/reset.css">
+    <link rel="stylesheet" href="./styleindex.css">
+</head>
+<body>
+
+    <header >
+        <div class="feito"> 
+            <img src="./midia/logo.png" alt="" height="50" width="50"> 
+           <img src="./midia/feito.png" alt="" height="50" width="60">
+        </div><br><br>
+        <nav>
+
+          <p class="titulo">Adoção</p>
+            <ul>
+                <li>
+                   
+                       
+                   
+                   <a href="./cadastro.html">Cadastro</a> 
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                  <a href="./index.html">Adoção </a>
+                    &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; 
+                  <a href="./perdi.html">Perdi/Encontrei um PET</a>
+                    &nbsp;&nbsp;&nbsp;  &nbsp;&nbsp; 
+                  <a href="./sobre.html">Sobre nós</a>
+                </li>
+            </ul>
+        </nav>
+        <img src="./midia/gato4.png" alt="" width="100%" height="250">
+
+
+        
+    </header>
+    <main class="adocao">
+
+<div class="container-texto">
+<div class="texto">
+  <p>
+    A Querido Bichinho é uma organização sem fins lucrativos dedicada ao resgate e adoção de animais abandonados. Fundada em 2018 por Mariana Alves, uma apaixonada pela causa animal, nossa ONG nasceu do desejo de oferecer uma segunda chance para cães e gatos em situação de vulnerabilidade.
+  </p><br>
+  <p>
+    O Centro fica na Rua dos Aumigos, nº 123, Bairro Patinhas Felizes, Cidade dos Bichinhos, Estado do Amor, e funciona de segunda-feira a domingo, das 9h30 às 12h e das 13h30 às 15h30.
+  </p>
+ 
+</div>
+
+<div class="foto">
+  <img src="./midia/bg-adocao.png" alt="" width="" height="250px">
+</div>
+
+</div>
+
+<div class="escritadisponivel">
+    Animais disponíveis para Adoção:
+</div>
+
+<div class="filtro">
+  <label for="especie">Espécie:</label>
+  <select id="especie">
+    <option value="todos">Todos</option>
+    <option value="gato">Gato</option>
+    <option value="cao">Cão</option>
+  </select>
+
+  <label for="genero">Gênero:</label>
+  <select id="genero">
+    <option value="todos">Todos</option>
+    <option value="masculino">Macho</option>
+    <option value="feminino">Fêmea</option>
+  </select>
+</div>
+<CENTER>
+
+  <div class="container">
+
+    
+    <div class="card"  data-especie="gato" data-genero="masculino">
+  <div class="topo-card">
+    <img src="./midia/apolo.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+  
+  <div class="info-principal">
+    <h3>Apolo</h3> 
+    <p>
+      <span class="tipo felino">Felino</span> | 
+      <span class="genero macho">Macho</span>
+    </p>
+  </div>
+  
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>Carinhoso, agitado e vacinado</p>
+    </div>
+  </div>
+  
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+
+  
+  
+    <div class="card" data-especie="cao" data-genero="feminino">
+      <div class="topo-card">
+        <img src="./midia/bela.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+      </div>
+  
+      <div class="info-principal">
+        <h3>Bela</h3>
+        <p>
+           <span class="tipo canino">Canino</span> | 
+          <span class="genero femea">femea</span>
+        </p>
+      </div>
+      <div class="caracteristicas">
+        <button class="btn-caracteristicas">Ver Características</button>
+        <div class="detalhes">
+          <p>Calma e gosta de brincar</p>
+        </div>
+      </div>
+      <button class="btn-visita">Solicitar Visita</button>
+    </div>
+ 
+
+  <div class="card" data-especie="gato" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/GATO2.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+
+    <div class="info-principal">
+      <h3>Rex</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+        <span class="genero macho">Macho</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Gosta de brincar, vacinado, castrado</p>
+      </div>
+       <div id="modalFoto" class="modal">
+  <span class="fechar">&times;</span>
+  <img class="modal-conteudo" id="fotoModal">
+</div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+ </div>
+</div>
+
+
+
+
+ 
+
+
+
+ 
+<div class="container">
+  
+  <div class="card" data-especie="cao" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/Dengo.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+
+    <div class="info-principal">
+      <h3>Dengo</h3>
+      <p>
+         <span class="tipo canino">Canino</span> | 
+        <span class="genero macho">Macho</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Carinhoso e agitado</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+
+
+ <div class="card" data-especie="cao" data-genero="feminino">
+  <div class="topo-card">
+    <img src="./midia/belinha.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+ 
+  <div class="info-principal">
+    <h3>Belinha</h3>
+    <p>  <span class="tipo canino">Canino</span> | 
+      <span class="genero femea">Fêmea</span>
+    </p>
+  </div>
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>brava, tímida e vacinada</p>
+    </div>
+  </div >
+  <button class="btn-visita">Solicitar Visita</button>
+  <div id="mensagem-cadastro" class="mensagem-cadastro">
+    Para solicitar visita, é necessário se cadastrar.
+  </div>
+ </div>
+
+
+
+
+ <div class="card" data-especie="cao" data-genero="feminino">
+  <div class="topo-card">
+    <img src="./midia/Cacau.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+  
+  <div class="info-principal">
+    <h3>Cacau</h3>
+    <p>
+      <span class="tipo canino">Canino</span> | 
+      <span class="genero femea">Fêmea</span>
+    </p>
+  </div>
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>Apegada e carinhosa</p>
+    </div>
+  </div>
+  <button class="btn-visita">Solicitar Visita</button>
+ </div>
+ </div>
+
+
+
+ 
+
+
+ <div class="container">
+  <div class="card" data-especie="gato" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/black.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Black</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+      <span class="genero macho">Macho</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Calmo, carinhoso e brincalhão</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+  <div class="card" data-especie="gato" data-genero="feminino">
+    <div class="topo-card">
+      <img src="./midia/lola.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Lola</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+        <span class="genero femea">Fêmea</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Gosta de criança, obediente </p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+<div class="card" data-especie="gato" data-genero="masculino">
+  <div class="topo-card">
+    <img src="./midia/mingau.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+ 
+  <div class="info-principal">
+    <h3>Mingau</h3>
+    <p>
+      <span class="tipo felino">Felino</span> | 
+        <span class="genero macho">Macho</span>
+    </p>
+  </div>
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>Calmo, vacinado, castrado</p>
+    </div>
+  </div>
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+<div class="container" >
+  <div class="card" data-especie="cao" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/marley2.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Marley</h3>
+      <p>
+        <span class="tipo canino">Canino</span> | 
+        <span class="genero macho">Macho</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Agitado, vacinado, castrado</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+  <div class="card" data-especie="cao" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/yank2.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+   
+    <div class="info-principal">
+      <h3>Yank</h3>
+      <p>
+        <span class="tipo canino">Canino</span> | 
+        <span class="genero macho">Macho</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Bravo, carinhoso e vacinado</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+<div class="card" data-especie="gato" data-genero="masculino">
+  <div class="topo-card">
+    <img src="./midia/zeca.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+  
+  <div class="info-principal">
+    <h3>Zeca</h3>
+    <p>
+      <span class="tipo felino">Felino</span> | 
+        <span class="genero macho">Macho</span>
+    </p>
+  </div>
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>fofo e sociavel </p>
+    </div>
+  </div>
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+<div class="container">
+  <div class="card" data-especie="gato" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/zeus.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+   
+    <div class="info-principal">
+      <h3>Zeus</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+        <span class="genero macho">Macho</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Calmo, carinhoso e castrado</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+  <div class="card" data-especie="gato" data-genero="feminino">
+    <div class="topo-card">
+      <img src="./midia/chanel.webp" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Chanel</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+        <span class="genero femea">Fêmea</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>carinhosa e vacinada </p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+<div class="card" data-especie="gato" data-genero="masculino">
+  <div class="topo-card">
+    <img src="./midia/Olaf.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+
+  <div class="info-principal">
+    <h3>Olaf</h3>
+    <p>
+        <span class="tipo felino">Felino</span> | 
+        <span class="genero macho">Macho</span>
+    </p>
+  </div>
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>Gosta de brincar, vacinado, castrado</p>
+    </div>
+  </div>
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+<div class="container">
+  <div class="card" data-especie="cao" data-genero="feminino">
+    <div class="topo-card">
+      <img src="./midia/zara2.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+  
+    <div class="info-principal">
+      <h3>Zara</h3>
+      <p> 
+        <span class="tipo canino">Canino</span> | 
+        <span class="genero femea">Fêmea</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Castrada, brincalhona e amorosa</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+
+
+  <div class="card" data-especie="gato" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/zulu.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+   
+    <div class="info-principal">
+      <h3>Zulu</h3>
+      <p>
+         <span class="tipo felino">Felino</span> | 
+        <span class="genero macho">Macho</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Calmo e sociável</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+
+
+  
+
+
+<div class="card" data-especie="gato" data-genero="feminino">
+  <div class="topo-card">
+    <img src="./midia/lucy.webp" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+ 
+  <div class="info-principal">
+    <h3>Lucy</h3>
+    <p>
+       <span class="tipo felino">Felino</span> | 
+        <span class="genero femea">Fêmea</span>
+    </p>
+  </div>
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>Fofa, calma e vacinada</p>
+    </div>
+  </div>
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+ <div class="container">
+
+    <div class="card" class="card" data-especie="gato" data-genero="feminino">
+      <div class="topo-card">
+        <img src="./midia/Cherie.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+      </div>
+    
+      <div class="info-principal">
+        <h3>Cherie</h3>
+        <p>
+          <span class="tipo felino">Felino</span> | 
+      <span class="genero femea">Fêmea</span>
+        </p>
+      </div>
+      <div class="caracteristicas">
+        <button class="btn-caracteristicas">Ver Características</button>
+        <div class="detalhes">
+          <p>Brincalhona, reservada</p>
+        </div>
+      </div>
+      <button class="btn-visita">Solicitar Visita</button>
+    </div>
+  
+  <div class="card" class="card" data-especie="gato" data-genero="feminino">
+  <div class="topo-card">
+    <img src="./midia/juju.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+  
+  <div class="info-principal">
+    <h3>Juju</h3>
+    <p>
+      <span class="tipo felino">Felino</span> | 
+      <span class="genero femea">Fêmea</span>
+    </p>
+  </div>
+  
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>alegre e agitada</p>
+    </div>
+  </div>
+  
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+
+  <div class="card" class="card" data-especie="gato" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/nemo.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Nemo</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+      <span class="genero macho">Masculino</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Amoroso e calmo</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+ </div>
+</div>
+
+
+
+
+
+ <div class="container">
+
+    <div class="card" class="card" data-especie="cao" data-genero="masculino">
+      <div class="topo-card">
+        <img src="./midia/astor.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+      </div>
+    
+      <div class="info-principal">
+        <h3>Astor</h3>
+        <p>
+          <span class="tipo canino">Canino</span> | 
+      <span class="genero macho">Macho</span>
+        </p>
+      </div>
+      <div class="caracteristicas">
+        <button class="btn-caracteristicas">Ver Características</button>
+        <div class="detalhes">
+          <p>Agitado, sociável e vacinado</p>
+        </div>
+      </div>
+      <button class="btn-visita">Solicitar Visita</button>
+    </div>
+  
+  <div class="card" class="card" data-especie="gato" data-genero="feminino">
+  <div class="topo-card">
+    <img src="./midia/Daisy.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+  
+  <div class="info-principal">
+    <h3>Daisy</h3>
+    <p>
+      <span class="tipo felino">Felino</span> | 
+      <span class="genero femea">Fêmea</span>
+    </p>
+  </div>
+  
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>calma e carinhosa</p>
+    </div>
+  </div>
+  
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+
+  <div class="card" class="card" data-especie="gato" data-genero="feminino">
+    <div class="topo-card">
+      <img src="./midia/gothel.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Gothel</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+      <span class="genero femea">Fêmea</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Reservada e apegada</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+ </div>
+</div>
+
+
+
+
+ <div class="container">
+
+    <div class="card" class="card" data-especie="cao" data-genero="feminino">
+      <div class="topo-card">
+        <img src="./midia/kira.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+      </div>
+    
+      <div class="info-principal">
+        <h3>Kira</h3>
+        <p>
+          <span class="tipo canino">Canino</span> | 
+      <span class="genero femea">Fêmea</span>
+        </p>
+      </div>
+      <div class="caracteristicas">
+        <button class="btn-caracteristicas">Ver Características</button>
+        <div class="detalhes">
+          <p>Brincalhona, agitada e carinhosa</p>
+        </div>
+      </div>
+      <button class="btn-visita">Solicitar Visita</button>
+    </div>
+  
+  <div class="card" class="card" data-especie="cao" data-genero="feminino">
+  <div class="topo-card">
+    <img src="./midia/lily.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+  
+  <div class="info-principal">
+    <h3>Lily</h3>
+    <p>
+      <span class="tipo canino">canino</span> | 
+      <span class="genero femea">Fêmea</span>
+    </p>
+  </div>
+  
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>Gosta de crianças e tímida</p>
+    </div>
+  </div>
+  
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+
+  <div class="card" class="card" data-especie="cao" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/max.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Max</h3>
+      <p>
+        <span class="tipo canino">canino</span> | 
+      <span class="genero macho">Masculino</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Alegre e brincalhão</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+ </div>
+</div>
+
+
+
+
+ <div class="container">
+
+    <div class="card" class="card" data-especie="cao" data-genero="feminino">
+      <div class="topo-card">
+        <img src="./midia/mel.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+      </div>
+    
+      <div class="info-principal">
+        <h3>Mel</h3>
+        <p>
+          <span class="tipo canino">Canino</span> | 
+      <span class="genero femea">Fêmea</span>
+        </p>
+      </div>
+      <div class="caracteristicas">
+        <button class="btn-caracteristicas">Ver Características</button>
+        <div class="detalhes">
+          <p>Brincalhona e tímida</p>
+        </div>
+      </div>
+      <button class="btn-visita">Solicitar Visita</button>
+    </div>
+  
+  <div class="card" class="card" data-especie="cao" data-genero="masculino">
+  <div class="topo-card">
+    <img src="./midia/Oto.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+  </div>
+  
+  <div class="info-principal">
+    <h3>Oto</h3>
+    <p>
+      <span class="tipo felino">canino</span> | 
+      <span class="genero macho">Macho</span>
+    </p>
+  </div>
+  
+  <div class="caracteristicas">
+    <button class="btn-caracteristicas">Ver Características</button>
+    <div class="detalhes">
+      <p>Alegre e brincalhão</p>
+    </div>
+  </div>
+  
+  <button class="btn-visita">Solicitar Visita</button>
+</div>
+
+  <div class="card" class="card" data-especie="gato" data-genero="masculino">
+    <div class="topo-card">
+      <img src="./midia/Romeu.jpg" alt="Animal" class="foto-grande" id="fotoCard">
+    </div>
+    
+    <div class="info-principal">
+      <h3>Romeu</h3>
+      <p>
+        <span class="tipo felino">Felino</span> | 
+      <span class="genero macho">Masculino</span>
+      </p>
+    </div>
+    <div class="caracteristicas">
+      <button class="btn-caracteristicas">Ver Características</button>
+      <div class="detalhes">
+        <p>Gosta de crianças e vacinado</p>
+      </div>
+    </div>
+    <button class="btn-visita">Solicitar Visita</button>
+  </div>
+ </div>
+</div>
+
+
+
+ <div class="modal">
+    <span class="fechar">&times;</span>
+    <img class="modal-conteudo">
+  </div>
+
+ 
+<button id="verMaisBtn">Carregar Mais</button>
+
+</div>
+
+</CENTER>
+</main>
+
+
+<script src="funcindex.js"></script>
+
+
+<footer>
+     <img src="./midia/logo.png" alt="" height="100px"> <br>
+      &#169; Criado por Bianca Mattos da Silva <br>
+            📧 Contato: <a href="https://mail.google.com/mail/u/0/?fs=1&to=bianca.mattos.silva@escola.pr.gov.br&tf=cm" target="_blank">bianca.mattos.silva@escola.pr.gov.br - escolar </a>  <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="https://mail.google.com/mail/u/0/?fs=1&to=biancamattosdasilva13@gmail.com&tf=cm" target="_blank"> biancamattosdasilva13@gmail.com - pessoal </a> <br>
+
+            📱 Redes Sociais:  instagram:  <a href=https://www.instagram.com/mbiancandy target="_blank">@mbiancandy  </a> <br>
+
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            
+           GitHub:  <a href="https://github.com/Bianca-mattos" target="_blank">Bianca-mattos </a> <br>
+</footer>
+
+</body>
+</html>

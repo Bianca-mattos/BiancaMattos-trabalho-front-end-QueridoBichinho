@@ -1,0 +1,205 @@
+body{
+    background-color: rgb(173, 211, 236)
+}
+
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+
+.feito {
+    margin: 0;
+    display: flex;
+    background-color: rgb(142, 189, 220)
+}
+
+
+
+a {
+  color: #000000; /* cor normal do link */
+  text-decoration: none; /* tira o sublinhado */
+  transition: color 0.5s; /* faz a transição de cor durar 0.5 segundos */
+}
+
+/* Quando passar o mouse */
+a:hover {
+  color: #4478e8; /* cor que você quer que ele mude */
+  text-decoration: underline;
+}
+nav {
+  display: flex;
+  justify-content: space-between; /* coloca título de um lado e links do outro */
+  align-items: center; /* centraliza na vertical */
+  padding: 10px 20px; /* espaçamento */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 50%; /* espaço entre os links */
+      padding-left: 40%;
+}
+
+nav ul li {
+  font-size: 150%;
+  display: inline-block;
+  
+}
+.titulo{
+    font-size: 300%;
+
+    padding-right: 0%;
+    color: #1a3d7c;
+    font-weight: bold; 
+    }
+
+
+footer {
+   text-align: center;
+    background: #7aa2f2;
+    padding: 40px 0;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Container principal */
+.sobre-nos {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+
+/* Seção de Apresentação */
+.apresentacao h1 {
+  font-size: 3rem;
+  color: #1a3d7c; /* tom fofo e acolhedor */
+  text-align: center;
+  margin-bottom: 20px;
+  
+}
+
+
+
+.apresentacao p {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* Seção de vídeo */
+.video-sobre {
+  margin: 50px 0;
+  text-align: center;
+}
+
+.video-sobre h2 {
+  font-size: 2rem;
+  color: #1a3d7c;
+  margin-bottom: 20px;
+}
+
+.video-sobre video {
+  width: 80%;
+  max-width: 700px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+.faq h2 {
+  font-size: 2rem;
+  color: #1a3d7c;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.faq table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+  font-size: 1.3rem;
+}
+
+.faq th, .faq td {
+  border: 1px solid #1a3d7c;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.faq th {
+  background-color: #1a3d7c;
+  color: #fff;
+}
+
+
+
+.faq tr:hover {
+  background-color: #7aa2f2;
+  transition: 0.3s;
+}
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+  .video-sobre video {
+    width: 100%;
+  }
+  
+  .apresentacao h1 {
+    font-size: 2.2rem;
+  }
+  
+  .faq table, .faq th, .faq td {
+    font-size: 0.9rem;
+  }
+}
+
+.atabela {
+  color: #1a3d7c;
+}
+
+
+
+.fale-conosco {
+  background-color: #7aa2f2;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 15px;
+  margin-top: 50px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.fale-conosco h2 {
+  color: #1a3d7c;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.fale-conosco p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.fale-conosco a {
+  color:#1a3d7c;
+  text-decoration: none;
+}
+
+.fale-conosco a:hover {
+  text-decoration: underline;
+}
+
